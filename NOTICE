@@ -1,0 +1,56 @@
+Lodestar (北辰)
+Copyright 2026 The Lodestar Authors
+
+This product includes software developed by the Lodestar Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. A copy of the License is
+distributed with this product in the file LICENSE, and is also available at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+--------------------------------------------------------------------------------
+Third-party software redistributed with this product
+--------------------------------------------------------------------------------
+
+This project bundles the following third-party software in its distributed
+binaries. The components below are distributed under their own licenses, whose
+texts are reproduced in the source tree under vendor/licenses/.
+
+Apache Subversion (svn)
+    The svn command line client is bundled and used by the SVN plugin.
+    Licensed under the Apache License, Version 2.0.
+    Copyright The Apache Software Foundation.
+    Project: https://subversion.apache.org/
+    If a system copy of svn is detected at runtime, the bundled binary is used
+    instead.
+
+ripgrep (rg)
+    The rg binary is bundled and used as the fallback path of the code search
+    engine, when the built-in trigram index cannot serve a query.
+    Licensed under the MIT License (or the Unlicense, at your option).
+    Copyright Andrew Gallant.
+    Project: https://github.com/BurntSushi/ripgrep
+
+--------------------------------------------------------------------------------
+Third-party software used as dependencies (not redistributed)
+--------------------------------------------------------------------------------
+
+The following are used as source dependencies and are not redistributed as part
+of this project's binaries. Their licenses apply to the corresponding source
+files.
+
+    Rune / Rune UI         MIT License   https://github.com/anomalyco/rune
+    Parley                 MIT License   https://github.com/linebender/parley
+    Taffy                  MIT License   https://github.com/linebender/taffy
+    tree-sitter            MIT License   https://github.com/tree-sitter/tree-sitter
+    Tokio                  MIT License   https://github.com/tokio-rs/tokio
+    Protocol Buffers       BSD-3-Clause  https://github.com/protocolbuffers/protobuf
+
+--------------------------------------------------------------------------------
+License texts
+--------------------------------------------------------------------------------
+
+The full text of the Apache License, Version 2.0 is included in the LICENSE
+file at the root of this repository. The MIT license text for the components
+above is available in vendor/licenses/ within the source tree.
