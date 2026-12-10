@@ -13,7 +13,10 @@ desktop / mobile clients are thin views onto it.
 ## Status
 
 **Pre-alpha.** The architecture and scope in this repository are the source of
-truth; usable binaries are not published yet. The crates published under the
+truth; usable binaries are not published yet.
+
+The full product requirements specification is versioned alongside the code:
+[`docs/requirements.md`](docs/requirements.md). The crates published under the
 lodestar-* prefix will be incremental.
 
 ## Why
