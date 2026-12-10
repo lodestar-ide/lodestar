@@ -6,11 +6,3 @@
 # Tooling and release plumbing need a second pair of eyes.
 /.github/                       @lodestar-ide/maintainers
 /scripts/                      @lodestar-ide/maintainers
-# Default reviewers for everything in this repository.
-# The org owner is listed directly for now; replace with a maintainer team
-# once the org teams are bootstrapped.
-*                               @osenberg-x
-
-# Tooling and release plumbing need a second pair of eyes.
-/.github/                       @osenberg-x
-/scripts/                      @osenberg-x
