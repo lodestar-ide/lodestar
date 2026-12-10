@@ -47,7 +47,8 @@ desktop (Lodestar, Rust + Rune)      mobile (iOS / Android)
 
 ## Repository layout
 
-A single Cargo workspace:
+A single Cargo workspace. Only `lodestar-core` exists today — the remaining
+crates are the planned layout, delivered incrementally:
 
 | Crate | Purpose |
 | --- | --- |
