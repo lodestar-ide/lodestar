@@ -1,4 +1,12 @@
 # Default reviewers for everything in this repository.
+# Review responsibility lives with the maintainer team; individual reviewers
+# are requested through the team (@lodestar-ide/maintainers).
+*                               @lodestar-ide/maintainers
+
+# Tooling and release plumbing need a second pair of eyes.
+/.github/                       @lodestar-ide/maintainers
+/scripts/                      @lodestar-ide/maintainers
+# Default reviewers for everything in this repository.
 # The org owner is listed directly for now; replace with a maintainer team
 # once the org teams are bootstrapped.
 *                               @osenberg-x
